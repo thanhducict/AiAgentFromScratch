@@ -1,0 +1,83 @@
+
+string document = """
+Journey to the West is one of the Four Great Classical Novels of Chinese literature. It tells the story of a Buddhist monk named Tang Sanzang and his journey from China to India to obtain sacred Buddhist scriptures. The journey is long and dangerous. The monk travels with three disciples: Sun Wukong, Zhu Bajie, and Sha Wujing. A white dragon prince also joins them by transforming into a white horse. Along the way, they face many demons, monsters, and difficult challenges. Each member of the group has different abilities and personalities, but they must work together to complete their mission.
+
+SUN WUKONG - THE MONKEY KING
+
+Sun Wukong, also known as the Monkey King, was born from a magical stone on the Mountain of Flowers and Fruit. He became the king of the monkeys after discovering a waterfall cave that provided a safe home for them. Although he was born from stone, he had extraordinary intelligence and physical abilities.
+
+Sun Wukong traveled to find a master who could teach him magic. He became a student of Patriarch Subhuti, who taught him powerful abilities. Sun Wukong learned the 72 transformations, which allow him to change into different animals, people, and objects. He also learned the Cloud Somersault, a special flying technique that allows him to travel enormous distances with a single jump.
+
+His most famous weapon is the Ruyi Jingu Bang, also called the Golden Cudgel. It is a magical iron staff originally kept in the Dragon King's underwater palace. Sun Wukong can change its size and weight according to his wishes. He can make it as small as a needle or as large as a giant pillar. He usually keeps it behind his ear when he does not need it.
+
+Sun Wukong once challenged the authority of Heaven and caused great trouble in the celestial palace. He fought many heavenly soldiers and generals. Eventually, Buddha defeated him and trapped him under Five Elements Mountain for 500 years. Later, Tang Sanzang freed him. Sun Wukong became the monk's first disciple and protector. Although he is powerful and sometimes impatient, he is brave, clever, loyal, and always ready to fight dangerous enemies.
+
+TANG SANZANG - THE BUDDHIST MONK
+
+Tang Sanzang, also known as Tripitaka, is a Buddhist monk from China. His mission is to travel west to India and bring back sacred Buddhist scriptures. He believes that the scriptures can help people understand Buddhism and live better lives.
+
+Tang Sanzang is kind, compassionate, honest, and devoted to his religion. He does not like violence and often tries to help people, even when they may be dangerous. However, he is physically weak and has almost no fighting ability. Many demons want to capture him because they believe that eating his flesh will make them immortal.
+
+Tang Sanzang often gets into trouble because he sometimes trusts strangers too easily. He also misunderstands Sun Wukong's actions when the Monkey King attacks someone who appears to be an ordinary person but is actually a demon. Despite these problems, Tang Sanzang is determined to finish his mission. He represents kindness, faith, patience, and the importance of following a difficult goal.
+
+ZHU BAJIE - THE PIGSY
+
+Zhu Bajie, also known as Pigsy, was once a powerful heavenly officer called Marshal Tianpeng. He was responsible for commanding a large naval force in Heaven. However, he made a serious mistake and was punished by being sent to the human world.
+
+During his journey to the human world, he was accidentally reborn with the appearance of a half-human, half-pig creature. He later met Tang Sanzang and became the monk's second disciple. His famous weapon is a nine-toothed iron rake called the Nine-Toothed Rake. It is a powerful weapon that he uses when fighting demons.
+
+Zhu Bajie has many weaknesses. He loves eating, sleeping, and enjoying a comfortable life. He is often lazy and complains when the journey becomes difficult. He sometimes tries to avoid dangerous situations and may become jealous of Sun Wukong. However, he also has great physical strength and can help the group in battles. Despite his selfish behavior, he remains loyal to Tang Sanzang and his companions.
+
+SHA WUJING - SANDY
+
+Sha Wujing, also known as Sandy, was once a general in Heaven called the Curtain-Raising General. He served the Jade Emperor in the celestial palace. After an incident involving a valuable glass object, he was punished and sent to the human world.
+
+Sha Wujing became a monster living in the Flowing Sand River. He had a frightening appearance and attacked travelers who crossed the river. Later, Guanyin Bodhisattva helped him join Tang Sanzang's journey and become the monk's third disciple.
+
+His main weapon is a crescent-moon spade, a long-handled weapon that is useful in combat. Unlike Zhu Bajie, Sha Wujing is calm, honest, patient, and hardworking. He rarely complains and usually follows instructions. He often carries the group's luggage and supports his companions. Although he does not receive as much attention as Sun Wukong, he is an important and dependable member of the team.
+
+WHITE DRAGON HORSE
+
+The White Dragon Horse is actually a young dragon prince named Ao Lie. He is the third son of the Dragon King of the Western Sea. After accidentally destroying a valuable pearl belonging to his father, he was sentenced to death by the Jade Emperor.
+
+Guanyin Bodhisattva intervened and saved his life. She arranged for Ao Lie to help Tang Sanzang by becoming his horse. He transformed into a beautiful white horse and carried the monk throughout the journey to the West.
+
+Although he usually appears as an ordinary horse, he is actually a powerful dragon. He can transform back into his original dragon form when necessary. During the journey, he sometimes helps the group during dangerous situations. His role is important because Tang Sanzang needs a reliable way to travel across mountains, rivers, and other difficult places.
+
+GUANYIN BODHISATTVA
+
+Guanyin Bodhisattva is a highly respected Buddhist figure known for compassion, mercy, and wisdom. She plays an important role in organizing and guiding the journey to the West. She helps Tang Sanzang find his disciples and gives them opportunities to become better beings.
+
+Guanyin helps Sun Wukong after he is released from Five Elements Mountain. She also guides Zhu Bajie, Sha Wujing, and the White Dragon Prince toward joining the journey. When the group faces serious problems, Tang Sanzang sometimes asks her for help.
+
+Guanyin does not usually fight alongside the travelers. Instead, she provides advice, guidance, and magical assistance when necessary. She represents kindness and the importance of helping others. Her actions make the journey possible by bringing the main characters together.
+
+THE JADE EMPEROR
+
+The Jade Emperor is the ruler of Heaven and one of the most important authorities in the celestial world. Many gods, heavenly generals, and immortal beings serve under his command. He is responsible for maintaining order in Heaven and controlling the activities of many supernatural beings.
+
+When Sun Wukong first became famous, the Jade Emperor offered him a position in the heavenly administration. However, Sun Wukong was unhappy with his low position and wanted greater respect. He later rebelled against Heaven and declared himself the Great Sage Equal to Heaven.
+
+The Jade Emperor sent heavenly soldiers and powerful generals to stop Sun Wukong. However, many of them failed to defeat the Monkey King. Eventually, the Jade Emperor asked Buddha for help. This event shows the importance of the Jade Emperor as the highest ruler of the celestial government.
+
+ERLANG SHEN
+
+Erlang Shen is a powerful warrior god who serves Heaven. He is famous for his extraordinary fighting skills, magical abilities, and third eye in the middle of his forehead. His third eye allows him to recognize supernatural creatures and see through disguises.
+
+Erlang Shen can transform into different animals and objects. Like Sun Wukong, he has many magical abilities and is extremely difficult to defeat. He also has a powerful weapon and a loyal companion, a heavenly dog.
+
+When Sun Wukong rebelled against Heaven, Erlang Shen was sent to fight him. Their battle was very difficult because both warriors could transform into different forms and use powerful magic. Erlang Shen eventually worked with other heavenly forces to help capture Sun Wukong.
+
+Erlang Shen is respected as a skilled warrior and an important defender of Heaven. His battle with Sun Wukong is one of the most famous conflicts in the story.
+
+BUDDHA
+
+Buddha is a central spiritual figure in Journey to the West. He represents great wisdom, enlightenment, and spiritual power. He lives in the Western Paradise and has authority far beyond the ordinary gods and heavenly generals.
+
+When Sun Wukong caused trouble in Heaven, the Jade Emperor and his officials could not control him. Buddha challenged the Monkey King to escape from the palm of his hand. Sun Wukong believed that he had traveled to the end of the universe, but he had actually remained within Buddha's hand.
+
+Buddha then trapped Sun Wukong under Five Elements Mountain. The Monkey King remained there for 500 years until Tang Sanzang came and released him. Buddha's actions demonstrate the difference between physical power and spiritual wisdom.
+
+GOLD HORN KING AND SILVER HORN KING
+
+Gold Horn King and Silver Horn King are two powerful demon brothers who appear during Tang Sanzang's journey. They live in a mountain cave and

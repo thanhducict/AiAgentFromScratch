@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AiAgentFromScratch/AiAgentFromScratch.csproj" />
+  <Project Path="RAG/RAG.csproj" Id="960af38d-f2df-4817-aea0-23e50eafb441" />
+  <Project Path="ToolCalling/ToolCalling.csproj" Id="d39683cf-ec2f-48a2-a355-aa90d7a20344" />
+</Solution>
